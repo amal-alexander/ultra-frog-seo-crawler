@@ -1103,6 +1103,53 @@
             flex-shrink: 0;
         }
 
+        /* ─── FEATURES SECTION ─── */
+        .features-section {
+            padding: 80px 48px;
+            position: relative;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 40px;
+        }
+        
+        .feature-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 32px;
+            border-radius: 8px;
+            transition: transform 0.3s, background 0.3s, border-color 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            background: rgba(0, 255, 136, 0.03);
+            border-color: rgba(0, 255, 136, 0.2);
+        }
+        
+        .feature-icon {
+            font-size: 1.8rem;
+            margin-bottom: 16px;
+        }
+        
+        .feature-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.1rem;
+            color: var(--text);
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+        
+        .feature-desc {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 0.85rem;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
         /* ─── SENPAI SECTION ─── */
         .senpai-section {
             padding: 80px 40px;
@@ -1731,6 +1778,61 @@
             <div class="scroll-indicator">
                 <div class="scroll-mouse"></div>
                 <span class="scroll-label">Scroll</span>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <div class="section-divider"></div>
+        <section class="features-section" id="features">
+            <p class="section-label">Core Capabilities</p>
+            <h2 class="section-title">Built for <em>Technical SEOs</em></h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🕸️</div>
+                    <div class="feature-title">Internal & External Crawl</div>
+                    <div class="feature-desc">Deep link architecture analysis with precise mapping of internal paths vs. outbound external signals.</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📑</div>
+                    <div class="feature-title">Header Hierarchy Audit</div>
+                    <div class="feature-desc">Automated extraction and nested validation of H1, H2, H3, and H4 tags across every discovered page.</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📝</div>
+                    <div class="feature-title">Metadata Profiling</div>
+                    <div class="feature-desc">Audit page titles, meta descriptions, and character counts instantly to ensure search engine compliance.</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <div class="feature-title">Dynamic JS Rendering</div>
+                    <div class="feature-desc">Full headless browser support to crawl SPAs and JavaScript-heavy pages as Googlebot sees them.</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <div class="feature-title">Structured Schema Parsing</div>
+                    <div class="feature-desc">Automatic extraction and deep validation of JSON-LD Schema markup for rich snippet optimization.</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚦</div>
+                    <div class="feature-title">Response Code Tracking</div>
+                    <div class="feature-desc">Monitor HTTP status codes, detect redirect chains, and measure server response times in real-time.</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <div class="feature-title">Content Intelligence</div>
+                    <div class="feature-desc">Predictive Flesch Reading Ease scores and Text-to-HTML ratios to optimize user readability.</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <div class="feature-title">Multi-Domain Concurrency</div>
+                    <div class="feature-desc">Run threaded, high-efficiency crawls on up to four independent domains simultaneously.</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <div class="feature-title">AI Diagnostic Engine</div>
+                    <div class="feature-desc">Real-time streaming AI integration that automatically flags critical bottlenecks and priority SEO fixes.</div>
+                </div>
             </div>
         </section>
 
